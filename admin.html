@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - EntertainHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">🎮 EntertainHub</a>
+            </div>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="admin.html" class="nav-link active">👑 Admin</a>
+                <a href="#" onclick="logout()" class="nav-link">🚪 Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="admin-hero">
+        <div class="container">
+            <h1>👑 Admin Panel</h1>
+            <p id="admin-welcome">Welcome, Admin!</p>
+        </div>
+    </section>
+
+    <section class="admin-dashboard">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>📊 Total Users</h3>
+                    <p id="total-users">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>📝 Total Posts</h3>
+                    <p id="total-posts">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>⏳ Pending Posts</h3>
+                    <p id="pending-posts">0</p>
+                </div>
+            </div>
+
+            <div class="admin-section">
+                <h2>📋 Pending Posts for Review</h2>
+                <div id="pending-posts-list" class="pending-posts-container">
+                    <!-- Pending posts will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
